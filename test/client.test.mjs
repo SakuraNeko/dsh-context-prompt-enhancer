@@ -53,6 +53,7 @@ function makeClient({
   fetchHandler,
   attachments = [],
 } = {}) {
+  let definition
   let factory
   const storage = new Map()
   if (initialPrefs !== null) storage.set('dsh.prompt-enhancer.preferences.v1', JSON.stringify(initialPrefs))
@@ -93,7 +94,7 @@ function makeClient({
     throw new Error('unexpected fetch ' + url)
   }
   const context = {
-    window: { __ModuleLoader__: { load(definition) { factory = definition.factory } }, __DSH_PROMPT_ENHANCER_TEST_HOOK__: true },
+    window: { __ModuleLoader__: { load(loaded) { definition = loaded; factory = loaded.factory } }, __DSH_PROMPT_ENHANCER_TEST_HOOK__: true },
     navigator: { language: 'en' },
     localStorage: {
       getItem(key) { return storage.get(key) ?? null },
@@ -105,6 +106,7 @@ function makeClient({
   vm.createContext(context)
   vm.runInContext(CLIENT_SOURCE, context)
   assert.equal(typeof factory, 'function')
+  assert.equal(definition.id, JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8')).name)
   const module = factory((id) => id === 'react' ? React : undefined)
 
   let draftSnapshot = clone(initialDraft)

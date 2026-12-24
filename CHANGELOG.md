@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-12-24
+
+- Fixed the browser bundle identifier to match the published package name so DSH registers the client slots after installation from npm.
+- Added a regression check that the client module id equals `package.json`'s `name`.
+
 ## 1.0.0 — 2026-12-24
 
 First public release as `dsh-context-prompt-enhancer`.

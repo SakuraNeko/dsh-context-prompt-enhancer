@@ -1,6 +1,6 @@
 {
   "name": "dsh-context-prompt-enhancer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Context-aware prompt enhancement for DeepSeek Harness: clarify first, preview edits, preserve structured drafts, and never auto-send.",
   "license": "MIT",
   "author": "Sakura Neko",

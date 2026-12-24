@@ -1,6 +1,6 @@
 /* Context Prompt Enhancer client bundle for DeepSeek Harness (installed package). */
 window.__ModuleLoader__.load({
-  id: '@local/prompt-enhancer',
+  id: 'dsh-context-prompt-enhancer',
   factory(require) {
     const React = require('react')
     const h = React.createElement
