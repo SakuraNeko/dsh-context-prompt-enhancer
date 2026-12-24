@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Context prompt enhancer",
+    "description": "Context-aware prompt rewriting beside the composer. It uses the draft, this session's visible earlier messages (or relevant same-workspace history for a new session), readable attachment text, and attached images when the chosen model supports image input to clarify what you actually want. It can ask one focused question when intent is ambiguous. By default it shows a reviewable preview, including understanding, changes, and assumptions, and only replaces the draft after you confirm; settings also allow direct replacement with a Restore original control. Reference chips, quoted selections, command chips, and attachments are preserved through structured draft restoration. It never sends the message. Drafts, selected context, and readable attachments are sent to the chosen model; the plugin adds no extra logs or disk copies. Following the current session model is the default, with an optional dedicated model. Settings live on the plugin's own page (Plugins → Context prompt enhancer → Configure) and in DSH Settings → Context prompt enhancer. Requires DSH 0.3.0-rc.5 or a compatible release."
+  }
+}

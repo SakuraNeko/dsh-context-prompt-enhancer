@@ -1,0 +1,6 @@
+- insert:
+    - id: prompt-enhancer
+      name: 'dsh-context-prompt-enhancer'
+      config:
+        applyMode: preview
+        followSessionModel: true

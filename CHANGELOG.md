@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.0.0 — 2026-12-24
+
+First public release as `dsh-context-prompt-enhancer`.
+
+- Adds a context-aware prompt enhancement action to the DSH composer.
+- Uses visible prior conversation for existing sessions and same-workspace history only for new sessions.
+- Supports three explicit model outcomes: rewrite, keep, or one focused clarification question.
+- Shows a reviewable preview by default; optional direct replacement still keeps Restore original.
+- Protects reference chips, quoted selections, command chips and attachments through structured draft snapshots.
+- Guards against stale responses, draft changes, attachment changes, and manual edits after applying.
+- Provides real cancellation, one bounded repair retry for invalid model output, and draft-safe errors.
+- Adds a plugin-owned settings page in DSH Settings and the Plugins page, with light/dark and English/Chinese support.
+- First published to npm and GitHub by Sakura Neko.
