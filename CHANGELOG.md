@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 — 2026-12-27
+
+- Updated compatibility to DeepSeek Harness `0.4.0-rc.1`; `engines.dsh` is now `^0.4.0-rc.1`.
+- Verified the Host and Client integration against the 0.4 runtime change set: web routes, LLM calls, model catalogue, session history, composer slots and the plugin-owned settings page.
+- Updated English and Chinese documentation and plugin metadata for the new DSH release line.
+
 ## 1.0.1 — 2026-12-24
 
 - Fixed the browser bundle identifier to match the published package name so DSH registers the client slots after installation from npm.

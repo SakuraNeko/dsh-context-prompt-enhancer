@@ -20,7 +20,7 @@ English | [简体中文](README.zh.md)
 
 ## Install
 
-Requires DeepSeek Harness `0.3.0-rc.5` or a compatible `0.3.x` release and a configured model provider in DSH.
+Requires DeepSeek Harness `0.4.0-rc.1` or a compatible `0.4.x` release and a configured model provider in DSH.
 
 From the DSH CLI:
 
@@ -59,7 +59,7 @@ Open the plugin's own page at **Plugins → Context prompt enhancer → Configur
 
 ## Compatibility
 
-- Built and verified on DSH `0.3.0-rc.5`; package manifest declares `engines.dsh: ^0.3.0-rc.5`.
+- Built and verified on DSH `0.4.0-rc.1`; package manifest declares `engines.dsh: ^0.4.0-rc.1`.
 - Host + Web Client bundle. Host endpoints are authenticated same-origin routes registered through `ctx.webServer`; no unauthenticated API is exposed.
 - Client slots: `conversation.input.right`, `conversation.input.dock` for the composer action and suggestion card; `settings.section` and `settings.section.icon` for the plugin-owned settings page.
 - Locales: English and Simplified Chinese. The page and composer UI support DSH light and dark themes.

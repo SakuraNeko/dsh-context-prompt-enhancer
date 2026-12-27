@@ -20,7 +20,7 @@
 
 ## 安装
 
-需要 DeepSeek Harness `0.3.0-rc.5` 或兼容的 `0.3.x` 版本，并在 DSH 中配置了可用模型。
+需要 DeepSeek Harness `0.4.0-rc.1` 或兼容的 `0.4.x` 版本，并在 DSH 中配置了可用模型。
 
 在终端中使用 DSH CLI：
 
@@ -59,7 +59,7 @@ dsh plugin --profile <你的 profile> add dsh-context-prompt-enhancer
 
 ## 兼容性
 
-- 在 DSH `0.3.0-rc.5` 上构建并实机验证；`engines.dsh` 为 `^0.3.0-rc.5`。
+- 在 DSH `0.4.0-rc.1` 上构建并实机验证；`engines.dsh` 为 `^0.4.0-rc.1`。
 - Host + Web Client bundle。宿主接口是通过 `ctx.webServer` 注册的登录鉴权同源路由，不暴露未鉴权 API。
 - 客户端扩展点：`conversation.input.right`、`conversation.input.dock`（闪光按钮与建议卡片），以及 `settings.section`、`settings.section.icon`（插件自有设置页及导航图标）。
 - 界面语言：简体中文、English；适配 DSH 浅色/深色主题。
